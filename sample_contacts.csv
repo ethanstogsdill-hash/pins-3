@@ -1,0 +1,11 @@
+name,bank,group,seniority,email,deal_mention,specific_interest,school,referrer_name
+John Smith,Goldman Sachs,TMT M&A,Vice President,john.smith@gs.com,Salesforce acquisition,enterprise software M&A,Princeton,
+Sarah Johnson,Morgan Stanley,Healthcare,Associate,sarah.johnson@ms.com,Medtronic deal,medical device M&A,,
+Michael Chen,JP Morgan,Leveraged Finance,Managing Director,michael.chen@jpmorgan.com,Vista Equity financing,software LBOs,Stanford,
+Emily Davis,Evercore,Consumer Retail,Analyst,emily.davis@evercore.com,,luxury retail sector,Harvard,
+Robert Williams,Lazard,Restructuring,Director,robert.williams@lazard.com,Revlon restructuring,distressed situations,,
+Jennifer Lee,Centerview,Industrials,Vice President,jennifer.lee@centerviewpartners.com,aerospace defense work,industrial tech,,Jane Thompson
+David Martinez,Moelis,Real Estate,Associate,david.martinez@moelis.com,,commercial real estate,Wharton,
+Lisa Anderson,PJT Partners,Energy & Infrastructure,Analyst,lisa.anderson@pjtpartners.com,renewable energy deals,clean energy transition,,
+James Taylor,Guggenheim,FIG,Vice President,james.taylor@guggenheim.com,regional bank M&A,fintech disruption,Yale,
+Maria Garcia,Houlihan Lokey,Business Services,Managing Director,maria.garcia@hl.com,,B2B SaaS space,Princeton,
